@@ -2594,5 +2594,20 @@
     "siteName": "argymaq.com",
     "category": "clothing",
     "createdAt": "2026-11-27T12:00:00.000Z"
+  },
+  {
+    "url": "https://limpopo.kz/turism/turisticheskoe-snaryazhenie/ledovyj-instrument/ledorub/usy-dlya-ledoruba-petzl-v-link-u083aa00",
+    "title": "Усы для ледоруба Petzl V-LINK",
+    "price": 31365,
+    "currency": "KZT",
+    "imageUrl": "images/p-bf8528ff-1.jpg",
+    "images": [
+      "images/p-bf8528ff-1.jpg",
+      "images/p-bf8528ff-2.jpg",
+      "images/p-bf8528ff-3.jpg"
+    ],
+    "siteName": "limpopo.kz",
+    "category": "tourism",
+    "createdAt": "2026-11-27T12:00:00.000Z"
   }
 ]
