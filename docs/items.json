@@ -2566,5 +2566,20 @@
     "category": "clothing",
     "subcategory": "the-north-face",
     "createdAt": "2026-11-25T17:02:19.763Z"
+  },
+  {
+    "url": "https://yak.kz/odezhda/millet-bryuki-muzhskie-power",
+    "title": "Брюки Millet Power (мужские)",
+    "price": 39700,
+    "currency": "KZT",
+    "imageUrl": "images/p-61a8306d-1.jpg",
+    "images": [
+      "images/p-61a8306d-1.jpg",
+      "images/p-61a8306d-2.jpg",
+      "images/p-61a8306d-3.jpg"
+    ],
+    "siteName": "yak.kz",
+    "category": "clothing",
+    "createdAt": "2026-11-27T12:00:00.000Z"
   }
 ]
