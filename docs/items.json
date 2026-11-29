@@ -2581,5 +2581,18 @@
     "siteName": "yak.kz",
     "category": "clothing",
     "createdAt": "2026-11-27T12:00:00.000Z"
+  },
+  {
+    "url": "https://argymaq.com/product/kurtka-trehsloynaya-argymaq-explorer-black",
+    "title": "Куртка трёхслойная ARGYMAQ Explorer Black (Gore-Tex)",
+    "price": 79120,
+    "currency": "KZT",
+    "imageUrl": "images/argymaq-explorer-black.jpg",
+    "images": [
+      "images/argymaq-explorer-black.jpg"
+    ],
+    "siteName": "argymaq.com",
+    "category": "clothing",
+    "createdAt": "2026-11-27T12:00:00.000Z"
   }
 ]
